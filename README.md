@@ -33,12 +33,33 @@ didn't work.
 
 ## 🧪 Featured projects
 
-| Project | What it does | Stack |
+Every project has a held-out test set, a results table and an honest list of what didn't work.
+
+### 🤖 AI engineering: LLM systems you can trust
+
+| Project | What it does | Result |
 |---|---|---|
-| [**Knee MRI abnormality detection**](https://github.com/divyabasavraj/rsna-knee-mri-abnormality-detection) | RSNA Kaggle competition. A 2.5D CNN with attention pooling reads a full knee MRI study and scores 12 abnormalities. Trained on weak labels taken from radiology reports. **Public LB 0.916 macro AUC** | PyTorch, timm, Kaggle GPUs |
-| [**PatchPilot**](https://github.com/divyabasavraj/patchpilot) | RAG assistant for Python security advisories. Scans a `requirements.txt` and answers with citations, guarded against prompt injection, with evals in CI and nightly data releases | Python, RAG, LLMs, GitHub Actions |
-| [**Vision Assistant**](https://github.com/divyabasavraj/vision-assistant) · [live](https://vision-assistant-livid.vercel.app) | Web app for blind and low-vision users. A fine-tuned YOLO11n detector runs inside the phone browser and speaks obstacles aloud in real time. A vision-language model answers spoken questions | YOLO, TypeScript, Next.js |
-| [**LaunchLab Bangalore**](https://github.com/divyabasavraj/launchlab-bangalore) · [live](https://launchlab-bangalore.vercel.app) | Predicts a new Bangalore restaurant's Zomato rating and popularity before launch, with a live marketing brief | scikit-learn, Python, React |
+| [**ComplianceCrew**](https://github.com/divyabasavraj/compliance-crew) · [demo](https://huggingface.co/spaces/Divya52/compliance-crew) | Multi-agent review of fintech product docs against RBI digital-lending rules, with cited findings and a measured security layer. Runs on a local Qwen3 | **0.90 recall, 0.79 precision** on held-out docs; 7/8 unseen injection attacks blocked, 0/56 safe docs falsely blocked |
+| [**InvoiceLM**](https://github.com/divyabasavraj/invoice-lm) · [model](https://huggingface.co/Divya52/invoicelm-qwen3vl-4b-lora) | A 4B vision-language model I fine-tuned on a laptop (LoRA, MLX) to read Indian GST invoices into validated JSON, with code checking the arithmetic | **73% of invoices fully correct** vs 60% for a 7B model, 3× faster |
+| [**PatchPilot**](https://github.com/divyabasavraj/patchpilot) | RAG assistant for Python security advisories: scans a `requirements.txt`, answers with citations, with three guards against prompt injection and evals in CI | **100% citation accuracy**, 94% retrieval recall@5 on live data |
+| [**PayCheck**](https://github.com/divyabasavraj/paycheck) | Multi-agent "union rep" for India's gig delivery riders: reads payout screenshots, audits every rupee in plain Python, explains underpayment in Hindi, Kannada or Bengali | Vision read accuracy **91.8% → 97.6%** from code fixes alone; 629 tests |
+
+### 🧠 Deep learning
+
+| Project | What it does | Result |
+|---|---|---|
+| [**Knee MRI abnormality detection**](https://github.com/divyabasavraj/rsna-knee-mri-abnormality-detection) | RSNA Kaggle competition. A 2.5D CNN with attention pooling reads a full knee MRI study and scores 12 abnormalities, trained on weak labels from radiology reports | **Public LB 0.916 macro AUC** |
+| [**Vision Assistant**](https://github.com/divyabasavraj/vision-assistant) · [live](https://vision-assistant-livid.vercel.app) | Walking aid for blind and low-vision users: a YOLO11n I fine-tuned runs in the phone browser and speaks obstacles aloud; a vision-language model answers spoken questions | **mAP50 0.264 → 0.667**, ~5 fps on an iPhone |
+
+### 📊 Data analysis: from data to a decision
+
+| Project | What it does | Result |
+|---|---|---|
+| [**Q-Commerce Pulse**](https://github.com/divyabasavraj/qcommerce-pulse) · [dashboard](https://divyabasavraj.github.io/qcommerce-pulse/) | Live monitor of ~385k Play Store reviews for Blinkit, Zepto, Instamart and BigBasket, with weekly action lists and monthly decision memos written by CI | Top fix: Zepto refunds (**+0.22★** if halved); 7/8 predictions right |
+| [**SolarSchedule**](https://github.com/divyabasavraj/solar-schedule) | Day-ahead solar forecast for a 100 MW plant turned into ₹ decisions under India's tightening grid-deviation rules to 2031 | Deviation loss **₹316 → ₹201 lakh/yr (−36%)** |
+| [**LaunchLab Bangalore**](https://github.com/divyabasavraj/launchlab-bangalore) · [live](https://launchlab-bangalore.vercel.app) | Predicts a new Bangalore restaurant's Zomato rating and popularity before launch, with a live marketing brief | Interactive planner with live OpenStreetMap data |
+
+Also: [**ELIF**](https://github.com/divyabasavraj/elif-news) · [live](https://elif-news.vercel.app), the news rewritten so a five-year-old could follow it.
 
 ## 🛠️ Tech stack
 
@@ -82,9 +103,9 @@ didn't work.
 
 ## 🎯 Current focus
 
-- 🩻 Wrapping up the RSNA knee MRI competition and writing up what worked and what didn't
-- 🧠 Going deeper on deep learning for medical imaging and on evaluating LLM systems properly
-- 💼 Open to entry-level **Data Scientist**, **Machine Learning Engineer** and **AI Engineer** roles
+- 🎙️ Building next: a real-time voice agent for Indian languages
+- 🧠 Going deeper on evaluating LLM systems properly and on fine-tuning small models that run locally
+- 💼 Open to entry-level **Data Scientist**, **Machine Learning Engineer**, **AI Engineer** and **Data Analyst** roles
 
 ## 🤝 Connect with me
 
